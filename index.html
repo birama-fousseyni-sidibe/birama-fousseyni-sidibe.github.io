@@ -679,6 +679,7 @@ body,.nav,.ms li,.gauge,.pcard,.ccard,.slot,.feat,.proj,.sk > div{transition:bac
         <li data-i18n="tk_h4">Dört değerlendirme aşaması geçildi</li>
         <li data-i18n="tk_h5">ASELSAN tarafından düzenlendi</li>
       </ul>
+      <div id="teknofest-videos" style="margin:22px 0;scroll-margin-top:90px"><p class="subk" data-i18n="tk_v_h" style="margin:0 0 10px">Test videoları</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px"><figure style="margin:0"><video controls playsinline preload="metadata" poster="media/tk_stage1.jpg" style="width:100%;aspect-ratio:16/9;object-fit:contain;display:block;background:#000;border:1px solid var(--line)"><source src="media/tk_stage1.mp4" type="video/mp4"></video><figcaption data-i18n="tk_v1" style="font-size:14px;color:var(--muted);margin-top:6px">Aşama 1: manuel mod, sabit hedef</figcaption></figure><figure style="margin:0"><video controls playsinline preload="metadata" poster="media/tk_stage2.jpg" style="width:100%;aspect-ratio:16/9;object-fit:contain;display:block;background:#000;border:1px solid var(--line)"><source src="media/tk_stage2.mp4" type="video/mp4"></video><figcaption data-i18n="tk_v2" style="font-size:14px;color:var(--muted);margin-top:6px">Aşama 2: sürü saldırısı, birden fazla hedef</figcaption></figure><figure style="margin:0"><video controls playsinline preload="metadata" poster="media/tk_stage3.jpg" style="width:100%;aspect-ratio:16/9;object-fit:contain;display:block;background:#000;border:1px solid var(--line)"><source src="media/tk_stage3.mp4" type="video/mp4"></video><figcaption data-i18n="tk_v3" style="font-size:14px;color:var(--muted);margin-top:6px">Aşama 3: operatör arayüzüyle hareketli hedef takibi</figcaption></figure></div></div>
       <button class="btn primary" type="button" id="pd-open" data-i18n="tk_open">Proje detayını aç</button>
     </div>
   </article>
@@ -929,6 +930,8 @@ Object.assign(T.fr,{"f4d": "Bambara (langue maternelle), français (niveau langu
 Object.assign(T.en,{"f4d": "Bambara (native), French (native-level fluency), Turkish (C2), English (B2)"});
 Object.assign(T.fr,{"ban_alt": "La scène et les diplômés lors de la cérémonie de SUBÜ du 30 juillet 2026"});
 Object.assign(T.en,{"ban_alt": "The stage and graduates at the SUBÜ graduation ceremony on 30 July 2026"});
+Object.assign(T.fr,{"tk_v_h":"Vidéos de test","tk_v1":"Étape 1 : mode manuel, cible fixe","tk_v2":"Étape 2 : attaque en essaim, plusieurs cibles","tk_v3":"Étape 3 : suivi d'une cible mobile avec l'interface opérateur"});
+Object.assign(T.en,{"tk_v_h":"Test videos","tk_v1":"Stage 1: manual mode, fixed target","tk_v2":"Stage 2: swarm attack, multiple targets","tk_v3":"Stage 3: moving target tracking with the operator interface"});
 var afterLang=null;
 var $=function(id){return document.getElementById(id);},all=function(s,r){return [].slice.call((r||document).querySelectorAll(s));};
 var nodes=all("[data-i18n]"),alts=all("[data-i18n-alt]");
